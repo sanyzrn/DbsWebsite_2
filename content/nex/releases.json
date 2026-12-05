@@ -11784,7 +11784,7 @@
           "url": "https://github.com/sanyzrn/DbsNex-releases/releases/download/v0.7.8/Nex-Setup-0.7.8.exe",
           "kind": "other",
           "size": 12907772,
-          "downloads": 1,
+          "downloads": 2,
           "sha256": "e2cb45ec91ee9213c313b467e427ed1efe12cffd7ec6bebb9cc820bff6686991"
         },
         {
@@ -11852,7 +11852,7 @@
           "url": "https://github.com/sanyzrn/DbsNex-releases/releases/download/v0.7.7/Nex-Setup-0.7.7.exe",
           "kind": "other",
           "size": 12908725,
-          "downloads": 1,
+          "downloads": 2,
           "sha256": "c0ba0ec35987d80ef26613a35b9726e308eee04aadcc129594556fb6824822e8"
         },
         {
@@ -11920,7 +11920,7 @@
           "url": "https://github.com/sanyzrn/DbsNex-releases/releases/download/v0.7.6/Nex-Setup-0.7.6.exe",
           "kind": "other",
           "size": 12880181,
-          "downloads": 1,
+          "downloads": 2,
           "sha256": "ed1d99cabdb53bb84e4e2e79f32ef57f920da2ec82ce67766b724eb323a0fa1a"
         },
         {
@@ -11988,7 +11988,7 @@
           "url": "https://github.com/sanyzrn/DbsNex-releases/releases/download/v0.7.5/Nex-Setup-0.7.5.exe",
           "kind": "other",
           "size": 12876102,
-          "downloads": 2,
+          "downloads": 3,
           "sha256": "017248a7baa6c272d8f59d72c5e60f69379097d5963ab5f7fc50371851105690"
         },
         {
@@ -12056,7 +12056,7 @@
           "url": "https://github.com/sanyzrn/DbsNex-releases/releases/download/v0.7.2/Nex-Setup-0.7.2.exe",
           "kind": "other",
           "size": 12873686,
-          "downloads": 2,
+          "downloads": 3,
           "sha256": "16f9070fcc3f042a0149da8d9edd4cfca88231e0cc3ee5fd880422bca30f19c3"
         },
         {
@@ -12124,7 +12124,7 @@
           "url": "https://github.com/sanyzrn/DbsNex-releases/releases/download/v0.7.0/Nex-Setup-0.7.0.exe",
           "kind": "other",
           "size": 12462423,
-          "downloads": 1,
+          "downloads": 2,
           "sha256": "06e90d1dd658b15326977c7caf099845fc0dc551ebbf05deb078e53935224ecc"
         },
         {
@@ -12192,7 +12192,7 @@
           "url": "https://github.com/sanyzrn/DbsNex-releases/releases/download/v0.6.9/Nex-Setup-0.6.9.exe",
           "kind": "other",
           "size": 12406431,
-          "downloads": 2,
+          "downloads": 3,
           "sha256": "f74d9a301615c0441efee656f5f317854888575fa6b5a50be39f84dde2192428"
         }
       ]
@@ -12252,7 +12252,7 @@
           "url": "https://github.com/sanyzrn/DbsNex-releases/releases/download/v0.6.1/Nex-Setup-0.6.1.exe",
           "kind": "other",
           "size": 12405074,
-          "downloads": 1,
+          "downloads": 2,
           "sha256": "05978beff3e97f8c287a3b8b72cfec2d1abb2421a2bd9b181f31ff791e232316"
         }
       ]
@@ -12312,7 +12312,7 @@
           "url": "https://github.com/sanyzrn/DbsNex-releases/releases/download/v0.6.0/Nex-Setup-0.6.0.exe",
           "kind": "other",
           "size": 12390880,
-          "downloads": 1,
+          "downloads": 2,
           "sha256": "8aebd69a9073e0c1e76d6dbb4ade767c4f23f9c7d65e5112bbaf02980e1a0595"
         }
       ]
