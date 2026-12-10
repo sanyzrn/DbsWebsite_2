@@ -56,7 +56,7 @@
           "url": "https://github.com/sanyzrn/DbsNex-releases/releases/download/v2.8.11/Nex-2.8.11-x86_64.apk",
           "kind": "x64",
           "size": 70204903,
-          "downloads": 1,
+          "downloads": 2,
           "sha256": "73636ee637d45bb61868b224a53cda2d07bad3846bf2494c2cd78ebfdf7e59ab"
         },
         {
@@ -72,7 +72,7 @@
           "url": "https://github.com/sanyzrn/DbsNex-releases/releases/download/v2.8.11/SHA256SUMS",
           "kind": "other",
           "size": 611,
-          "downloads": 3,
+          "downloads": 4,
           "sha256": "ab63ac59f8af9d0af259f42077ad0c1bc31e1a864e6a5e793c8affc54f8fd96c"
         }
       ]
