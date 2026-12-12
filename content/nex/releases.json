@@ -344,7 +344,7 @@
           "url": "https://github.com/sanyzrn/DbsNex-releases/releases/download/v2.8.7/Nex-2.8.7-store.apk",
           "kind": "other",
           "size": 163556173,
-          "downloads": 4,
+          "downloads": 11,
           "sha256": "6cfba80a7ec2d5322e6a6ec59046397f5e8bcfd60f13ed2ca95ad6a7719b1b77"
         },
         {
@@ -376,7 +376,7 @@
           "url": "https://github.com/sanyzrn/DbsNex-releases/releases/download/v2.8.7/SHA256SUMS",
           "kind": "other",
           "size": 604,
-          "downloads": 2,
+          "downloads": 3,
           "sha256": "1277a72a8ea0564a5255a5f1343724d0b7de428ee34f45d6d62828fbd22353ae"
         }
       ]
